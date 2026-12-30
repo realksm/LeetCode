@@ -563,16 +563,56 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-73-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-28-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-36-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-9-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-113-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-41-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-56-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-16-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
-| LeetCode | 73 |
+| LeetCode | 113 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| LeetCode | [3021. Alice and Bob Playing Flower Game](https://leetcode.com/problems/alice-and-bob-playing-flower-game/) | Medium | Java | 0 ms | [solution.java](./LeetCode/Math/Medium/alice-and-bob-playing-flower-game/Java/solution.java) |
+| LeetCode | [0036. Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | Java | 1 ms | [solution.java](./LeetCode/Array/Medium/valid-sudoku/Java/solution.java) |
+| LeetCode | [0037. Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) | Hard | Java | 338 ms | [solution.java](./LeetCode/Array/Hard/sudoku-solver/Java/solution.java) |
+| LeetCode | [1792. Maximum Average Pass Ratio](https://leetcode.com/problems/maximum-average-pass-ratio/) | Medium | Java | 322 ms | [solution.java](./LeetCode/Array/Medium/maximum-average-pass-ratio/Java/solution.java) |
+| LeetCode | [3025. Find the Number of Ways to Place People I](https://leetcode.com/problems/find-the-number-of-ways-to-place-people-i/) | Medium | Java | 4 ms | [solution.java](./LeetCode/Array/Medium/find-the-number-of-ways-to-place-people-i/Java/solution.java) |
+| LeetCode | [3027. Find the Number of Ways to Place People II](https://leetcode.com/problems/find-the-number-of-ways-to-place-people-ii/) | Hard | Java | 47 ms | [solution.java](./LeetCode/Array/Hard/find-the-number-of-ways-to-place-people-ii/Java/solution.java) |
+| LeetCode | [3516. Find Closest Person](https://leetcode.com/problems/find-closest-person/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Math/Easy/find-closest-person/Java/solution.java) |
+| LeetCode | [2749. Minimum Operations to Make the Integer Zero](https://leetcode.com/problems/minimum-operations-to-make-the-integer-zero/) | Medium | Java | 0 ms | [solution.java](./LeetCode/Bit-Manipulation/Medium/minimum-operations-to-make-the-integer-zero/Java/solution.java) |
+| LeetCode | [3495. Minimum Operations to Make Array Elements Zero](https://leetcode.com/problems/minimum-operations-to-make-array-elements-zero/) | Hard | Java | 11 ms | [solution.java](./LeetCode/Array/Hard/minimum-operations-to-make-array-elements-zero/Java/solution.java) |
+| LeetCode | [0193. Valid Phone Numbers](https://leetcode.com/problems/valid-phone-numbers/) | Easy | Bash | 66 ms | [solution.sh](./LeetCode/Shell/Easy/valid-phone-numbers/Bash/solution.sh) |
+| LeetCode | [1962. Remove Stones to Minimize the Total](https://leetcode.com/problems/remove-stones-to-minimize-the-total/) | Medium | Java | 331 ms | [solution.java](./LeetCode/Array/Medium/remove-stones-to-minimize-the-total/Java/solution.java) |
+| LeetCode | [1331. Rank Transform of an Array](https://leetcode.com/problems/rank-transform-of-an-array/) | Easy | Java | 26 ms | [solution.java](./LeetCode/Array/Easy/rank-transform-of-an-array/Java/solution.java) |
+| LeetCode | [2014. Longest Subsequence Repeated k Times](https://leetcode.com/problems/longest-subsequence-repeated-k-times/) | Hard | Java | 195 ms | [solution.java](./LeetCode/Hash-Table/Hard/longest-subsequence-repeated-k-times/Java/solution.java) |
+| LeetCode | [2966. Divide Array Into Arrays With Max Difference](https://leetcode.com/problems/divide-array-into-arrays-with-max-difference/) | Medium | Java | 19 ms | [solution.java](./LeetCode/Array/Medium/divide-array-into-arrays-with-max-difference/Java/solution.java) |
+| LeetCode | [1304. Find N Unique Integers Sum up to Zero](https://leetcode.com/problems/find-n-unique-integers-sum-up-to-zero/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Array/Easy/find-n-unique-integers-sum-up-to-zero/Java/solution.java) |
+| LeetCode | [1352. Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Medium | Java | 17 ms | [solution.java](./LeetCode/Array/Medium/product-of-the-last-k-numbers/Java/solution.java) |
+| LeetCode | [0135. Candy](https://leetcode.com/problems/candy/) | Hard | Java | 3 ms | [solution.java](./LeetCode/Array/Hard/candy/Java/solution.java) |
+| LeetCode | [3362. Zero Array Transformation III](https://leetcode.com/problems/zero-array-transformation-iii/) | Medium | Java | 30 ms | [solution.java](./LeetCode/Array/Medium/zero-array-transformation-iii/Java/solution.java) |
+| LeetCode | [1317. Convert Integer to the Sum of Two No-Zero Integers](https://leetcode.com/problems/convert-integer-to-the-sum-of-two-no-zero-integers/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Math/Easy/convert-integer-to-the-sum-of-two-no-zero-integers/Java/solution.java) |
+| LeetCode | [2327. Number of People Aware of a Secret](https://leetcode.com/problems/number-of-people-aware-of-a-secret/) | Medium | Java | 3 ms | [solution.java](./LeetCode/Dynamic-Programming/Medium/number-of-people-aware-of-a-secret/Java/solution.java) |
+| LeetCode | [0155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Java | 5 ms | [solution.java](./LeetCode/Stack/Medium/min-stack/Java/solution.java) |
+| LeetCode | [0892. Surface Area of 3D Shapes](https://leetcode.com/problems/surface-area-of-3d-shapes/) | Easy | Java | 4 ms | [solution.java](./LeetCode/Array/Easy/surface-area-of-3d-shapes/Java/solution.java) |
+| LeetCode | [1733. Minimum Number of People to Teach](https://leetcode.com/problems/minimum-number-of-people-to-teach/) | Medium | Java | 23 ms | [solution.java](./LeetCode/Array/Medium/minimum-number-of-people-to-teach/Java/solution.java) |
+| LeetCode | [2785. Sort Vowels in a String](https://leetcode.com/problems/sort-vowels-in-a-string/) | Medium | Java | 9 ms | [solution.java](./LeetCode/String/Medium/sort-vowels-in-a-string/Java/solution.java) |
+| LeetCode | [2410. Maximum Matching of Players With Trainers](https://leetcode.com/problems/maximum-matching-of-players-with-trainers/) | Medium | Java | 25 ms | [solution.java](./LeetCode/Array/Medium/maximum-matching-of-players-with-trainers/Java/solution.java) |
+| LeetCode | [1550. Three Consecutive Odds](https://leetcode.com/problems/three-consecutive-odds/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Array/Easy/three-consecutive-odds/Java/solution.java) |
+| LeetCode | [3227. Vowels Game in a String](https://leetcode.com/problems/vowels-game-in-a-string/) | Medium | Java | 2 ms | [solution.java](./LeetCode/Math/Medium/vowels-game-in-a-string/Java/solution.java) |
+| LeetCode | [1128. Number of Equivalent Domino Pairs](https://leetcode.com/problems/number-of-equivalent-domino-pairs/) | Easy | Java | 13 ms | [solution.java](./LeetCode/Array/Easy/number-of-equivalent-domino-pairs/Java/solution.java) |
+| LeetCode | [3397. Maximum Number of Distinct Elements After Operations](https://leetcode.com/problems/maximum-number-of-distinct-elements-after-operations/) | Medium | Java | 19 ms | [solution.java](./LeetCode/Array/Medium/maximum-number-of-distinct-elements-after-operations/Java/solution.java) |
+| LeetCode | [3541. Find Most Frequent Vowel and Consonant](https://leetcode.com/problems/find-most-frequent-vowel-and-consonant/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Hash-Table/Easy/find-most-frequent-vowel-and-consonant/Java/solution.java) |
+| LeetCode | [1394. Find Lucky Integer in an Array](https://leetcode.com/problems/find-lucky-integer-in-an-array/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Array/Easy/find-lucky-integer-in-an-array/Java/solution.java) |
+| LeetCode | [0386. Lexicographical Numbers](https://leetcode.com/problems/lexicographical-numbers/) | Medium | Java | 5 ms | [solution.java](./LeetCode/Depth-First-Search/Medium/lexicographical-numbers/Java/solution.java) |
+| LeetCode | [1888. Minimum Number of Flips to Make the Binary String Alternating](https://leetcode.com/problems/minimum-number-of-flips-to-make-the-binary-string-alternating/) | Medium | Java | 18 ms | [solution.java](./LeetCode/String/Medium/minimum-number-of-flips-to-make-the-binary-string-alternating/Java/solution.java) |
+| LeetCode | [0966. Vowel Spellchecker](https://leetcode.com/problems/vowel-spellchecker/) | Medium | Java | 15 ms | [solution.java](./LeetCode/Array/Medium/vowel-spellchecker/Java/solution.java) |
+| LeetCode | [3136. Valid Word](https://leetcode.com/problems/valid-word/) | Easy | Java | 1 ms | [solution.java](./LeetCode/String/Easy/valid-word/Java/solution.java) |
+| LeetCode | [3330. Find the Original Typed String I](https://leetcode.com/problems/find-the-original-typed-string-i/) | Easy | Java | 1 ms | [solution.java](./LeetCode/String/Easy/find-the-original-typed-string-i/Java/solution.java) |
+| LeetCode | [3333. Find the Original Typed String II](https://leetcode.com/problems/find-the-original-typed-string-ii/) | Hard | Java | 175 ms | [solution.java](./LeetCode/String/Hard/find-the-original-typed-string-ii/Java/solution.java) |
+| LeetCode | [1935. Maximum Number of Words You Can Type](https://leetcode.com/problems/maximum-number-of-words-you-can-type/) | Easy | Java | 2 ms | [solution.java](./LeetCode/Hash-Table/Easy/maximum-number-of-words-you-can-type/Java/solution.java) |
+| LeetCode | [2197. Replace Non-Coprime Numbers in Array](https://leetcode.com/problems/replace-non-coprime-numbers-in-array/) | Hard | Java | 37 ms | [solution.java](./LeetCode/Array/Hard/replace-non-coprime-numbers-in-array/Java/solution.java) |
+| LeetCode | [2353. Design a Food Rating System](https://leetcode.com/problems/design-a-food-rating-system/) | Medium | Java | 192 ms | [solution.java](./LeetCode/Array/Medium/design-a-food-rating-system/Java/solution.java) |
 | LeetCode | [2040. Kth Smallest Product of Two Sorted Arrays](https://leetcode.com/problems/kth-smallest-product-of-two-sorted-arrays/) | Hard | Java | 63 ms | [solution.java](./LeetCode/Array/Hard/kth-smallest-product-of-two-sorted-arrays/Java/solution.java) |
 | LeetCode | [3408. Design Task Manager](https://leetcode.com/problems/design-task-manager/) | Medium | Java | 289 ms | [solution.java](./LeetCode/Hash-Table/Medium/design-task-manager/Java/solution.java) |
 | LeetCode | [1695. Maximum Erasure Value](https://leetcode.com/problems/maximum-erasure-value/) | Medium | Java | 6 ms | [solution.java](./LeetCode/Array/Medium/maximum-erasure-value/Java/solution.java) |
