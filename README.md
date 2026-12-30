@@ -563,16 +563,56 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-33-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-17-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-14-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-2-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-73-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-28-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-36-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-9-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
-| LeetCode | 33 |
+| LeetCode | 73 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| LeetCode | [2040. Kth Smallest Product of Two Sorted Arrays](https://leetcode.com/problems/kth-smallest-product-of-two-sorted-arrays/) | Hard | Java | 63 ms | [solution.java](./LeetCode/Array/Hard/kth-smallest-product-of-two-sorted-arrays/Java/solution.java) |
+| LeetCode | [3408. Design Task Manager](https://leetcode.com/problems/design-task-manager/) | Medium | Java | 289 ms | [solution.java](./LeetCode/Hash-Table/Medium/design-task-manager/Java/solution.java) |
+| LeetCode | [1695. Maximum Erasure Value](https://leetcode.com/problems/maximum-erasure-value/) | Medium | Java | 6 ms | [solution.java](./LeetCode/Array/Medium/maximum-erasure-value/Java/solution.java) |
+| LeetCode | [0594. Longest Harmonious Subsequence](https://leetcode.com/problems/longest-harmonious-subsequence/) | Easy | Java | 16 ms | [solution.java](./LeetCode/Array/Easy/longest-harmonious-subsequence/Java/solution.java) |
+| LeetCode | [3484. Design Spreadsheet](https://leetcode.com/problems/design-spreadsheet/) | Medium | Java | 98 ms | [solution.java](./LeetCode/Array/Medium/design-spreadsheet/Java/solution.java) |
+| LeetCode | [3508. Implement Router](https://leetcode.com/problems/implement-router/) | Medium | Java | 154 ms | [solution.java](./LeetCode/Array/Medium/implement-router/Java/solution.java) |
+| LeetCode | [1912. Design Movie Rental System](https://leetcode.com/problems/design-movie-rental-system/) | Hard | Java | 522 ms | [solution.java](./LeetCode/Array/Hard/design-movie-rental-system/Java/solution.java) |
+| LeetCode | [3005. Count Elements With Maximum Frequency](https://leetcode.com/problems/count-elements-with-maximum-frequency/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Array/Easy/count-elements-with-maximum-frequency/Java/solution.java) |
+| LeetCode | [0165. Compare Version Numbers](https://leetcode.com/problems/compare-version-numbers/) | Medium | Java | 0 ms | [solution.java](./LeetCode/Two-Pointers/Medium/compare-version-numbers/Java/solution.java) |
+| LeetCode | [0166. Fraction to Recurring Decimal](https://leetcode.com/problems/fraction-to-recurring-decimal/) | Medium | Java | 2 ms | [solution.java](./LeetCode/Hash-Table/Medium/fraction-to-recurring-decimal/Java/solution.java) |
+| LeetCode | [0120. Triangle](https://leetcode.com/problems/triangle/) | Medium | Java | 9 ms | [solution.java](./LeetCode/Array/Medium/triangle/Java/solution.java) |
+| LeetCode | [0611. Valid Triangle Number](https://leetcode.com/problems/valid-triangle-number/) | Medium | Java | 23 ms | [solution.java](./LeetCode/Array/Medium/valid-triangle-number/Java/solution.java) |
+| LeetCode | [0812. Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | Easy | Java | 10 ms | [solution.java](./LeetCode/Array/Easy/largest-triangle-area/Java/solution.java) |
+| LeetCode | [0976. Largest Perimeter Triangle](https://leetcode.com/problems/largest-perimeter-triangle/) | Easy | Java | 9 ms | [solution.java](./LeetCode/Array/Easy/largest-perimeter-triangle/Java/solution.java) |
+| LeetCode | [1039. Minimum Score Triangulation of Polygon](https://leetcode.com/problems/minimum-score-triangulation-of-polygon/) | Medium | Java | 5 ms | [solution.java](./LeetCode/Array/Medium/minimum-score-triangulation-of-polygon/Java/solution.java) |
+| LeetCode | [2221. Find Triangular Sum of an Array](https://leetcode.com/problems/find-triangular-sum-of-an-array/) | Medium | Java | 41 ms | [solution.java](./LeetCode/Array/Medium/find-triangular-sum-of-an-array/Java/solution.java) |
+| LeetCode | [1518. Water Bottles](https://leetcode.com/problems/water-bottles/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Math/Easy/water-bottles/Java/solution.java) |
+| LeetCode | [3100. Water Bottles II](https://leetcode.com/problems/water-bottles-ii/) | Medium | Java | 0 ms | [solution.java](./LeetCode/Math/Medium/water-bottles-ii/Java/solution.java) |
+| LeetCode | [0407. Trapping Rain Water II](https://leetcode.com/problems/trapping-rain-water-ii/) | Hard | Java | 9 ms | [solution.java](./LeetCode/Array/Hard/trapping-rain-water-ii/Java/solution.java) |
+| LeetCode | [0011. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Java | 5 ms | [solution.java](./LeetCode/Array/Medium/container-with-most-water/Java/solution.java) |
+| LeetCode | [0417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | Java | 4 ms | [solution.java](./LeetCode/Array/Medium/pacific-atlantic-water-flow/Java/solution.java) |
+| LeetCode | [0778. Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard | Java | 3 ms | [solution.java](./LeetCode/Array/Hard/swim-in-rising-water/Java/solution.java) |
+| LeetCode | [1488. Avoid Flood in The City](https://leetcode.com/problems/avoid-flood-in-the-city/) | Medium | Java | 36 ms | [solution.java](./LeetCode/Array/Medium/avoid-flood-in-the-city/Java/solution.java) |
+| LeetCode | [2300. Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/) | Medium | Java | 45 ms | [solution.java](./LeetCode/Array/Medium/successful-pairs-of-spells-and-potions/Java/solution.java) |
+| LeetCode | [3494. Find the Minimum Amount of Time to Brew Potions](https://leetcode.com/problems/find-the-minimum-amount-of-time-to-brew-potions/) | Medium | Java | 196 ms | [solution.java](./LeetCode/Array/Medium/find-the-minimum-amount-of-time-to-brew-potions/Java/solution.java) |
+| LeetCode | [3147. Taking Maximum Energy From the Mystic Dungeon](https://leetcode.com/problems/taking-maximum-energy-from-the-mystic-dungeon/) | Medium | Java | 3 ms | [solution.java](./LeetCode/Array/Medium/taking-maximum-energy-from-the-mystic-dungeon/Java/solution.java) |
+| LeetCode | [3186. Maximum Total Damage With Spell Casting](https://leetcode.com/problems/maximum-total-damage-with-spell-casting/) | Medium | Java | 288 ms | [solution.java](./LeetCode/Array/Medium/maximum-total-damage-with-spell-casting/Java/solution.java) |
+| LeetCode | [3539. Find Sum of Array Product of Magical Sequences](https://leetcode.com/problems/find-sum-of-array-product-of-magical-sequences/) | Hard | Java | 20 ms | [solution.java](./LeetCode/Array/Hard/find-sum-of-array-product-of-magical-sequences/Java/solution.java) |
+| LeetCode | [2273. Find Resultant Array After Removing Anagrams](https://leetcode.com/problems/find-resultant-array-after-removing-anagrams/) | Easy | Java | 2 ms | [solution.java](./LeetCode/Array/Easy/find-resultant-array-after-removing-anagrams/Java/solution.java) |
+| LeetCode | [3349. Adjacent Increasing Subarrays Detection I](https://leetcode.com/problems/adjacent-increasing-subarrays-detection-i/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Array/Easy/adjacent-increasing-subarrays-detection-i/Java/solution.java) |
+| LeetCode | [3350. Adjacent Increasing Subarrays Detection II](https://leetcode.com/problems/adjacent-increasing-subarrays-detection-ii/) | Medium | Java | 17 ms | [solution.java](./LeetCode/Array/Medium/adjacent-increasing-subarrays-detection-ii/Java/solution.java) |
+| LeetCode | [2598. Smallest Missing Non-negative Integer After Operations](https://leetcode.com/problems/smallest-missing-non-negative-integer-after-operations/) | Medium | Java | 7 ms | [solution.java](./LeetCode/Array/Medium/smallest-missing-non-negative-integer-after-operations/Java/solution.java) |
+| LeetCode | [3003. Maximize the Number of Partitions After Operations](https://leetcode.com/problems/maximize-the-number-of-partitions-after-operations/) | Hard | Java | 1 ms | [solution.java](./LeetCode/String/Hard/maximize-the-number-of-partitions-after-operations/Java/solution.java) |
+| LeetCode | [1625. Lexicographically Smallest String After Applying Operations](https://leetcode.com/problems/lexicographically-smallest-string-after-applying-operations/) | Medium | Java | 72 ms | [solution.java](./LeetCode/String/Medium/lexicographically-smallest-string-after-applying-operations/Java/solution.java) |
+| LeetCode | [2011. Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Array/Easy/final-value-of-variable-after-performing-operations/Java/solution.java) |
+| LeetCode | [3346. Maximum Frequency of an Element After Performing Operations I](https://leetcode.com/problems/maximum-frequency-of-an-element-after-performing-operations-i/) | Medium | Java | 11 ms | [solution.java](./LeetCode/Array/Medium/maximum-frequency-of-an-element-after-performing-operations-i/Java/solution.java) |
+| LeetCode | [3347. Maximum Frequency of an Element After Performing Operations II](https://leetcode.com/problems/maximum-frequency-of-an-element-after-performing-operations-ii/) | Hard | Java | 515 ms | [solution.java](./LeetCode/Array/Hard/maximum-frequency-of-an-element-after-performing-operations-ii/Java/solution.java) |
+| LeetCode | [3461. Check If Digits Are Equal in String After Operations I](https://leetcode.com/problems/check-if-digits-are-equal-in-string-after-operations-i/) | Easy | Java | 22 ms | [solution.java](./LeetCode/Math/Easy/check-if-digits-are-equal-in-string-after-operations-i/Java/solution.java) |
+| LeetCode | [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Array/Easy/concatenation-of-array/Java/solution.java) |
+| LeetCode | [0217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Java | 10 ms | [solution.java](./LeetCode/Array/Easy/contains-duplicate/Java/solution.java) |
 | LeetCode | [0242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Java | 2 ms | [solution.java](./LeetCode/Hash-Table/Easy/valid-anagram/Java/solution.java) |
 | LeetCode | [0001. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Java | 2 ms | [solution.java](./LeetCode/Array/Easy/two-sum/Java/solution.java) |
 | LeetCode | [0014. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Array/Easy/longest-common-prefix/Java/solution.java) |
