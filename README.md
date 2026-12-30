@@ -559,3 +559,19 @@ Collection of LeetCode questions!
 | [3233-maximize-the-number-of-partitions-after-operations](https://github.com/realksm/LeetCode/tree/master/3233-maximize-the-number-of-partitions-after-operations) |
 | [3851-find-sum-of-array-product-of-magical-sequences](https://github.com/realksm/LeetCode/tree/master/3851-find-sum-of-array-product-of-magical-sequences) |
 <!---LeetCode Topics End-->
+
+<!-- CODESYNC:START -->
+## Synced Solutions Dashboard
+
+![Total Solved](https://img.shields.io/badge/Solved-1-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-0-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-1-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
+
+| Platform | Solved |
+| --- | ---: |
+| LeetCode | 1 |
+
+### Problems
+
+| Platform | Problem | Difficulty | Language | Runtime | Solution |
+| --- | --- | --- | --- | --- | --- |
+| LeetCode | [0008. String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | Medium | Java | 2 ms | [solution.java](./LeetCode/String/Medium/string-to-integer-atoi/Java/solution.java) |
+<!-- CODESYNC:END -->
