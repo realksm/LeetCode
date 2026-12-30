@@ -563,16 +563,17 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-25-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-10-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-13-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-2-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-26-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-10-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-14-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-2-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
-| LeetCode | 25 |
+| LeetCode | 26 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| LeetCode | [0049. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Java | 7 ms | [solution.java](./LeetCode/Array/Medium/group-anagrams/Java/solution.java) |
 | LeetCode | [0912. Sort an Array](https://leetcode.com/problems/sort-an-array/) | Medium | Java | 28 ms | [solution.java](./LeetCode/Array/Medium/sort-an-array/Java/solution.java) |
 | LeetCode | [0075. Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Java | 0 ms | [solution.java](./LeetCode/Array/Medium/sort-colors/Java/solution.java) |
 | LeetCode | [0347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Java | 15 ms | [solution.java](./LeetCode/Array/Medium/top-k-frequent-elements/Java/solution.java) |
