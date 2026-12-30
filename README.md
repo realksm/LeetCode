@@ -563,16 +563,17 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-17-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-9-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-6-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-2-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-18-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-9-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-7-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-2-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
-| LeetCode | 17 |
+| LeetCode | 18 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| LeetCode | [3835. Count Subarrays With Cost Less Than or Equal to K](https://leetcode.com/problems/count-subarrays-with-cost-less-than-or-equal-to-k/) | Medium | Java | 53 ms | [solution.java](./LeetCode/Array/Medium/count-subarrays-with-cost-less-than-or-equal-to-k/Java/solution.java) |
 | LeetCode | [2037. Minimum Number of Moves to Seat Everyone](https://leetcode.com/problems/minimum-number-of-moves-to-seat-everyone/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Array/Easy/minimum-number-of-moves-to-seat-everyone/Java/solution.java) |
 | LeetCode | [1854. Maximum Population Year](https://leetcode.com/problems/maximum-population-year/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Array/Easy/maximum-population-year/Java/solution.java) |
 | LeetCode | [3345. Smallest Divisible Digit Product I](https://leetcode.com/problems/smallest-divisible-digit-product-i/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Math/Easy/smallest-divisible-digit-product-i/Java/solution.java) |
