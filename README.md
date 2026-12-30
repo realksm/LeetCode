@@ -563,16 +563,17 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-9-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-4-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-4-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-10-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-4-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-5-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
-| LeetCode | 9 |
+| LeetCode | 10 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| LeetCode | [3302. Find the Lexicographically Smallest Valid Sequence](https://leetcode.com/problems/find-the-lexicographically-smallest-valid-sequence/) | Medium | Java | 36 ms | [solution.java](./LeetCode/Two-Pointers/Medium/find-the-lexicographically-smallest-valid-sequence/Java/solution.java) |
 | LeetCode | [1541. Minimum Insertions to Balance a Parentheses String](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) | Medium | Java | 9 ms | [solution.java](./LeetCode/String/Medium/minimum-insertions-to-balance-a-parentheses-string/Java/solution.java) |
 | LeetCode | [2824. Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | Easy | Java | 3 ms | [solution.java](./LeetCode/Array/Easy/count-pairs-whose-sum-is-less-than-target/Java/solution.java) |
 | LeetCode | [4148. Total Character Score](https://leetcode.com/problems/total-character-score/) | Easy | Java | 2 ms | [solution.java](./LeetCode/General/Easy/total-character-score/Java/solution.java) |
