@@ -563,16 +563,17 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-29-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-13-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-14-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-2-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-30-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-14-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-14-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-2-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
-| LeetCode | 29 |
+| LeetCode | 30 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| LeetCode | [0027. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Array/Easy/remove-element/Java/solution.java) |
 | LeetCode | [0169. Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Java | 2 ms | [solution.java](./LeetCode/Array/Easy/majority-element/Java/solution.java) |
 | LeetCode | [0705. Design HashSet](https://leetcode.com/problems/design-hashset/) | Easy | Java | 13 ms | [solution.java](./LeetCode/Array/Easy/design-hashset/Java/solution.java) |
 | LeetCode | [0706. Design HashMap](https://leetcode.com/problems/design-hashmap/) | Easy | Java | 18 ms | [solution.java](./LeetCode/Array/Easy/design-hashmap/Java/solution.java) |
