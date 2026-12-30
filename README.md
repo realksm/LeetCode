@@ -563,16 +563,17 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-7-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-3-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-3-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-8-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-4-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-3-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
-| LeetCode | 7 |
+| LeetCode | 8 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| LeetCode | [2824. Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | Easy | Java | 3 ms | [solution.java](./LeetCode/Array/Easy/count-pairs-whose-sum-is-less-than-target/Java/solution.java) |
 | LeetCode | [4148. Total Character Score](https://leetcode.com/problems/total-character-score/) | Easy | Java | 2 ms | [solution.java](./LeetCode/General/Easy/total-character-score/Java/solution.java) |
 | LeetCode | [0319. Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | Java | 0 ms | [solution.java](./LeetCode/Math/Medium/bulb-switcher/Java/solution.java) |
 | LeetCode | [2053. Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Java | 7 ms | [solution.java](./LeetCode/Array/Easy/kth-distinct-string-in-an-array/Java/solution.java) |
