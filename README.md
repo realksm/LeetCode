@@ -563,16 +563,17 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-14-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-6-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-6-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-2-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-15-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-7-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-6-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-2-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
-| LeetCode | 14 |
+| LeetCode | 15 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| LeetCode | [3345. Smallest Divisible Digit Product I](https://leetcode.com/problems/smallest-divisible-digit-product-i/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Math/Easy/smallest-divisible-digit-product-i/Java/solution.java) |
 | LeetCode | [3731. Find Missing Elements](https://leetcode.com/problems/find-missing-elements/) | Easy | Java | 2 ms | [solution.java](./LeetCode/Array/Easy/find-missing-elements/Java/solution.java) |
 | LeetCode | [4010. Maximize Pair Strength Using GCD](https://leetcode.com/problems/maximize-pair-strength-using-gcd/) | Easy | Java | 957 ms | [solution.java](./LeetCode/Array/Easy/maximize-pair-strength-using-gcd/Java/solution.java) |
 | LeetCode | [4011. Count Subarrays With Even Odd Ratio I](https://leetcode.com/problems/count-subarrays-with-even-odd-ratio-i/) | Medium | Java | 43 ms | [solution.java](./LeetCode/Array/Medium/count-subarrays-with-even-odd-ratio-i/Java/solution.java) |
