@@ -4,13 +4,6 @@
 
 **Topics:** `Two Pointers` · `String`
 
-## Submission Stats
-
-| Metric | Value | Percentile |
-| --- | --- | --- |
-| Runtime | 1 ms | Beats 99.93% |
-| Memory | 42.9 MB | Beats 52.70% |
-
 ## Problem Statement
 
 You are given a string `s` of length `n` consisting of lowercase English letters.
