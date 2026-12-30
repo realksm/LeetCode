@@ -563,15 +563,16 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-1-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-0-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-1-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-2-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-1-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-1-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
-| LeetCode | 1 |
+| LeetCode | 2 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| LeetCode | [3884. First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Two-Pointers/Easy/first-matching-character-from-both-ends/Java/solution.java) |
 | LeetCode | [0008. String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | Medium | Java | 2 ms | [solution.java](./LeetCode/String/Medium/string-to-integer-atoi/Java/solution.java) |
 <!-- CODESYNC:END -->
