@@ -563,16 +563,17 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-12-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-4-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-6-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-2-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-13-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-5-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-6-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-2-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
-| LeetCode | 12 |
+| LeetCode | 13 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| LeetCode | [4010. Maximize Pair Strength Using GCD](https://leetcode.com/problems/maximize-pair-strength-using-gcd/) | Easy | Java | 957 ms | [solution.java](./LeetCode/Array/Easy/maximize-pair-strength-using-gcd/Java/solution.java) |
 | LeetCode | [4011. Count Subarrays With Even Odd Ratio I](https://leetcode.com/problems/count-subarrays-with-even-odd-ratio-i/) | Medium | Java | 43 ms | [solution.java](./LeetCode/Array/Medium/count-subarrays-with-even-odd-ratio-i/Java/solution.java) |
 | LeetCode | [3348. Smallest Divisible Digit Product II](https://leetcode.com/problems/smallest-divisible-digit-product-ii/) | Hard | Java | 57 ms | [solution.java](./LeetCode/Math/Hard/smallest-divisible-digit-product-ii/Java/solution.java) |
 | LeetCode | [3302. Find the Lexicographically Smallest Valid Sequence](https://leetcode.com/problems/find-the-lexicographically-smallest-valid-sequence/) | Medium | Java | 36 ms | [solution.java](./LeetCode/Two-Pointers/Medium/find-the-lexicographically-smallest-valid-sequence/Java/solution.java) |
