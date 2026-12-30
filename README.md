@@ -563,16 +563,17 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-21-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-10-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-9-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-2-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-22-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-10-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-10-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-2-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
-| LeetCode | 21 |
+| LeetCode | 22 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| LeetCode | [0304. Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | Medium | Java | 98 ms | [solution.java](./LeetCode/Array/Medium/range-sum-query-2d-immutable/Java/solution.java) |
 | LeetCode | [0238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Java | 2 ms | [solution.java](./LeetCode/Array/Medium/product-of-array-except-self/Java/solution.java) |
 | LeetCode | [0083. Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Linked-List/Easy/remove-duplicates-from-sorted-list/Java/solution.java) |
 | LeetCode | [0713. Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Medium | Java | 2 ms | [solution.java](./LeetCode/Array/Medium/subarray-product-less-than-k/Java/solution.java) |
