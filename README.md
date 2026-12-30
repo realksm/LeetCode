@@ -563,16 +563,17 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-31-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-15-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-14-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-2-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-32-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-16-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-14-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-2-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
-| LeetCode | 31 |
+| LeetCode | 32 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| LeetCode | [0001. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Java | 2 ms | [solution.java](./LeetCode/Array/Easy/two-sum/Java/solution.java) |
 | LeetCode | [0014. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Array/Easy/longest-common-prefix/Java/solution.java) |
 | LeetCode | [0027. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Array/Easy/remove-element/Java/solution.java) |
 | LeetCode | [0169. Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Java | 2 ms | [solution.java](./LeetCode/Array/Easy/majority-element/Java/solution.java) |
