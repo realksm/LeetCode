@@ -11,6 +11,13 @@
 | Runtime | 2 ms | Beats 99.49% |
 | Memory | 43.3 MB | Beats 40.72% |
 
+## Approach & Complexity
+
+- **Time Complexity:** `O(n)`
+- **Space Complexity:** `O(1)`
+
+test
+
 ## Problem Statement
 
 Implement the `myAtoi(string s)` function, which converts a string to a 32-bit signed integer.
