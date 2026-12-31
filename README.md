@@ -563,16 +563,56 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-113-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-41-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-56-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-16-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-153-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-57-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-75-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-21-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
-| LeetCode | 113 |
+| LeetCode | 153 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| LeetCode | [3423. Maximum Difference Between Adjacent Elements in a Circular Array](https://leetcode.com/problems/maximum-difference-between-adjacent-elements-in-a-circular-array/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Array/Easy/maximum-difference-between-adjacent-elements-in-a-circular-array/Java/solution.java) |
+| LeetCode | [1968. Array With Elements Not Equal to Average of Neighbors](https://leetcode.com/problems/array-with-elements-not-equal-to-average-of-neighbors/) | Medium | Java | 2 ms | [solution.java](./LeetCode/Array/Medium/array-with-elements-not-equal-to-average-of-neighbors/Java/solution.java) |
+| LeetCode | [0703. Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | Java | 20 ms | [solution.java](./LeetCode/Tree/Easy/kth-largest-element-in-a-stream/Java/solution.java) |
+| LeetCode | [0938. Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Tree/Easy/range-sum-of-bst/Java/solution.java) |
+| LeetCode | [2106. Maximum Fruits Harvested After at Most K Steps](https://leetcode.com/problems/maximum-fruits-harvested-after-at-most-k-steps/) | Hard | Java | 3 ms | [solution.java](./LeetCode/Array/Hard/maximum-fruits-harvested-after-at-most-k-steps/Java/solution.java) |
+| LeetCode | [1422. Maximum Score After Splitting a String](https://leetcode.com/problems/maximum-score-after-splitting-a-string/) | Easy | Java | 1 ms | [solution.java](./LeetCode/String/Easy/maximum-score-after-splitting-a-string/Java/solution.java) |
+| LeetCode | [3028. Ant on the Boundary](https://leetcode.com/problems/ant-on-the-boundary/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Array/Easy/ant-on-the-boundary/Java/solution.java) |
+| LeetCode | [3432. Count Partitions with Even Sum Difference](https://leetcode.com/problems/count-partitions-with-even-sum-difference/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Array/Easy/count-partitions-with-even-sum-difference/Java/solution.java) |
+| LeetCode | [0904. Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | Java | 47 ms | [solution.java](./LeetCode/Array/Medium/fruit-into-baskets/Java/solution.java) |
+| LeetCode | [0459. Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | Easy | Java | 75 ms | [solution.java](./LeetCode/String/Easy/repeated-substring-pattern/Java/solution.java) |
+| LeetCode | [0686. Repeated String Match](https://leetcode.com/problems/repeated-string-match/) | Medium | Java | 262 ms | [solution.java](./LeetCode/String/Medium/repeated-string-match/Java/solution.java) |
+| LeetCode | [1360. Number of Days Between Two Dates](https://leetcode.com/problems/number-of-days-between-two-dates/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Math/Easy/number-of-days-between-two-dates/Java/solution.java) |
+| LeetCode | [1386. Cinema Seat Allocation](https://leetcode.com/problems/cinema-seat-allocation/) | Medium | Java | 41 ms | [solution.java](./LeetCode/Array/Medium/cinema-seat-allocation/Java/solution.java) |
+| LeetCode | [3477. Fruits Into Baskets II](https://leetcode.com/problems/fruits-into-baskets-ii/) | Easy | Java | 3 ms | [solution.java](./LeetCode/Array/Easy/fruits-into-baskets-ii/Java/solution.java) |
+| LeetCode | [0091. Decode Ways](https://leetcode.com/problems/decode-ways/) | Medium | Java | 0 ms | [solution.java](./LeetCode/String/Medium/decode-ways/Java/solution.java) |
+| LeetCode | [0733. Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Array/Easy/flood-fill/Java/solution.java) |
+| LeetCode | [3479. Fruits Into Baskets III](https://leetcode.com/problems/fruits-into-baskets-iii/) | Medium | Java | 105 ms | [solution.java](./LeetCode/Array/Medium/fruits-into-baskets-iii/Java/solution.java) |
+| LeetCode | [3363. Find the Maximum Number of Fruits Collected](https://leetcode.com/problems/find-the-maximum-number-of-fruits-collected/) | Hard | Java | 79 ms | [solution.java](./LeetCode/Array/Hard/find-the-maximum-number-of-fruits-collected/Java/solution.java) |
+| LeetCode | [0808. Soup Servings](https://leetcode.com/problems/soup-servings/) | Medium | Java | 0 ms | [solution.java](./LeetCode/Math/Medium/soup-servings/Java/solution.java) |
+| LeetCode | [0231. Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Math/Easy/power-of-two/Java/solution.java) |
+| LeetCode | [0869. Reordered Power of 2](https://leetcode.com/problems/reordered-power-of-2/) | Medium | Java | 0 ms | [solution.java](./LeetCode/Hash-Table/Medium/reordered-power-of-2/Java/solution.java) |
+| LeetCode | [2641. Cousins in Binary Tree II](https://leetcode.com/problems/cousins-in-binary-tree-ii/) | Medium | Java | 20 ms | [solution.java](./LeetCode/Hash-Table/Medium/cousins-in-binary-tree-ii/Java/solution.java) |
+| LeetCode | [2438. Range Product Queries of Powers](https://leetcode.com/problems/range-product-queries-of-powers/) | Medium | Java | 3 ms | [solution.java](./LeetCode/Array/Medium/range-product-queries-of-powers/Java/solution.java) |
+| LeetCode | [2787. Ways to Express an Integer as Sum of Powers](https://leetcode.com/problems/ways-to-express-an-integer-as-sum-of-powers/) | Medium | Java | 12 ms | [solution.java](./LeetCode/Dynamic-Programming/Medium/ways-to-express-an-integer-as-sum-of-powers/Java/solution.java) |
+| LeetCode | [0326. Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | Java | 7 ms | [solution.java](./LeetCode/Math/Easy/power-of-three/Java/solution.java) |
+| LeetCode | [2264. Largest 3-Same-Digit Number in String](https://leetcode.com/problems/largest-3-same-digit-number-in-string/) | Easy | Java | 1 ms | [solution.java](./LeetCode/String/Easy/largest-3-same-digit-number-in-string/Java/solution.java) |
+| LeetCode | [0342. Power of Four](https://leetcode.com/problems/power-of-four/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Math/Easy/power-of-four/Java/solution.java) |
+| LeetCode | [1323. Maximum 69 Number](https://leetcode.com/problems/maximum-69-number/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Math/Easy/maximum-69-number/Java/solution.java) |
+| LeetCode | [0837. New 21 Game](https://leetcode.com/problems/new-21-game/) | Medium | Java | 4 ms | [solution.java](./LeetCode/Math/Medium/new-21-game/Java/solution.java) |
+| LeetCode | [0679. 24 Game](https://leetcode.com/problems/24-game/) | Hard | Java | 1 ms | [solution.java](./LeetCode/Array/Hard/24-game/Java/solution.java) |
+| LeetCode | [2348. Number of Zero-Filled Subarrays](https://leetcode.com/problems/number-of-zero-filled-subarrays/) | Medium | Java | 3 ms | [solution.java](./LeetCode/Array/Medium/number-of-zero-filled-subarrays/Java/solution.java) |
+| LeetCode | [1277. Count Square Submatrices with All Ones](https://leetcode.com/problems/count-square-submatrices-with-all-ones/) | Medium | Java | 7 ms | [solution.java](./LeetCode/Array/Medium/count-square-submatrices-with-all-ones/Java/solution.java) |
+| LeetCode | [1504. Count Submatrices With All Ones](https://leetcode.com/problems/count-submatrices-with-all-ones/) | Medium | Java | 5 ms | [solution.java](./LeetCode/Array/Medium/count-submatrices-with-all-ones/Java/solution.java) |
+| LeetCode | [3195. Find the Minimum Area to Cover All Ones I](https://leetcode.com/problems/find-the-minimum-area-to-cover-all-ones-i/) | Medium | Java | 5 ms | [solution.java](./LeetCode/Array/Medium/find-the-minimum-area-to-cover-all-ones-i/Java/solution.java) |
+| LeetCode | [3197. Find the Minimum Area to Cover All Ones II](https://leetcode.com/problems/find-the-minimum-area-to-cover-all-ones-ii/) | Hard | Java | 40 ms | [solution.java](./LeetCode/Array/Hard/find-the-minimum-area-to-cover-all-ones-ii/Java/solution.java) |
+| LeetCode | [1493. Longest Subarray of 1's After Deleting One Element](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/) | Medium | Java | 3 ms | [solution.java](./LeetCode/Array/Medium/longest-subarray-of-1s-after-deleting-one-element/Java/solution.java) |
+| LeetCode | [0498. Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | Medium | Java | 3 ms | [solution.java](./LeetCode/Array/Medium/diagonal-traverse/Java/solution.java) |
+| LeetCode | [3000. Maximum Area of Longest Diagonal Rectangle](https://leetcode.com/problems/maximum-area-of-longest-diagonal-rectangle/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Array/Easy/maximum-area-of-longest-diagonal-rectangle/Java/solution.java) |
+| LeetCode | [3459. Length of Longest V-Shaped Diagonal Segment](https://leetcode.com/problems/length-of-longest-v-shaped-diagonal-segment/) | Hard | Java | 159 ms | [solution.java](./LeetCode/Array/Hard/length-of-longest-v-shaped-diagonal-segment/Java/solution.java) |
+| LeetCode | [3446. Sort Matrix by Diagonals](https://leetcode.com/problems/sort-matrix-by-diagonals/) | Medium | Java | 3 ms | [solution.java](./LeetCode/Array/Medium/sort-matrix-by-diagonals/Java/solution.java) |
 | LeetCode | [3021. Alice and Bob Playing Flower Game](https://leetcode.com/problems/alice-and-bob-playing-flower-game/) | Medium | Java | 0 ms | [solution.java](./LeetCode/Math/Medium/alice-and-bob-playing-flower-game/Java/solution.java) |
 | LeetCode | [0036. Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | Java | 1 ms | [solution.java](./LeetCode/Array/Medium/valid-sudoku/Java/solution.java) |
 | LeetCode | [0037. Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) | Hard | Java | 338 ms | [solution.java](./LeetCode/Array/Hard/sudoku-solver/Java/solution.java) |
