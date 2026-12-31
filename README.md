@@ -563,16 +563,29 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-153-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-57-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-75-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-21-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-166-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-64-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-80-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-22-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
-| LeetCode | 153 |
+| LeetCode | 166 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| LeetCode | [1805. Number of Different Integers in a String](https://leetcode.com/problems/number-of-different-integers-in-a-string/) | Easy | Java | 3 ms | [solution.java](./LeetCode/Hash-Table/Easy/number-of-different-integers-in-a-string/Java/solution.java) |
+| LeetCode | [1116. Print Zero Even Odd](https://leetcode.com/problems/print-zero-even-odd/) | Medium | Java | 6 ms | [solution.java](./LeetCode/Concurrency/Medium/print-zero-even-odd/Java/solution.java) |
+| LeetCode | [0898. Bitwise ORs of Subarrays](https://leetcode.com/problems/bitwise-ors-of-subarrays/) | Medium | Java | 136 ms | [solution.java](./LeetCode/Array/Medium/bitwise-ors-of-subarrays/Java/solution.java) |
+| LeetCode | [3487. Maximum Unique Subarray Sum After Deletion](https://leetcode.com/problems/maximum-unique-subarray-sum-after-deletion/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Array/Easy/maximum-unique-subarray-sum-after-deletion/Java/solution.java) |
+| LeetCode | [0292. Nim Game](https://leetcode.com/problems/nim-game/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Math/Easy/nim-game/Java/solution.java) |
+| LeetCode | [0375. Guess Number Higher or Lower II](https://leetcode.com/problems/guess-number-higher-or-lower-ii/) | Medium | Java | 7 ms | [solution.java](./LeetCode/Math/Medium/guess-number-higher-or-lower-ii/Java/solution.java) |
+| LeetCode | [0771. Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Hash-Table/Easy/jewels-and-stones/Java/solution.java) |
+| LeetCode | [0748. Shortest Completing Word](https://leetcode.com/problems/shortest-completing-word/) | Easy | Java | 4 ms | [solution.java](./LeetCode/Array/Easy/shortest-completing-word/Java/solution.java) |
+| LeetCode | [0118. Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Java | 0 ms | [solution.java](./LeetCode/Array/Easy/pascals-triangle/Java/solution.java) |
+| LeetCode | [0324. Wiggle Sort II](https://leetcode.com/problems/wiggle-sort-ii/) | Medium | Java | 6 ms | [solution.java](./LeetCode/Array/Medium/wiggle-sort-ii/Java/solution.java) |
+| LeetCode | [1668. Maximum Repeating Substring](https://leetcode.com/problems/maximum-repeating-substring/) | Easy | Java | 1 ms | [solution.java](./LeetCode/String/Easy/maximum-repeating-substring/Java/solution.java) |
+| LeetCode | [2310. Sum of Numbers With Units Digit K](https://leetcode.com/problems/sum-of-numbers-with-units-digit-k/) | Medium | Java | 1 ms | [solution.java](./LeetCode/Math/Medium/sum-of-numbers-with-units-digit-k/Java/solution.java) |
+| LeetCode | [2561. Rearranging Fruits](https://leetcode.com/problems/rearranging-fruits/) | Hard | Java | 40 ms | [solution.java](./LeetCode/Array/Hard/rearranging-fruits/Java/solution.java) |
 | LeetCode | [3423. Maximum Difference Between Adjacent Elements in a Circular Array](https://leetcode.com/problems/maximum-difference-between-adjacent-elements-in-a-circular-array/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Array/Easy/maximum-difference-between-adjacent-elements-in-a-circular-array/Java/solution.java) |
 | LeetCode | [1968. Array With Elements Not Equal to Average of Neighbors](https://leetcode.com/problems/array-with-elements-not-equal-to-average-of-neighbors/) | Medium | Java | 2 ms | [solution.java](./LeetCode/Array/Medium/array-with-elements-not-equal-to-average-of-neighbors/Java/solution.java) |
 | LeetCode | [0703. Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | Java | 20 ms | [solution.java](./LeetCode/Tree/Easy/kth-largest-element-in-a-stream/Java/solution.java) |
