@@ -573,6 +573,7 @@ Collection of LeetCode questions!
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| LeetCode | [2053. Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Java | 7 ms | [solution.java](./LeetCode/Array/Easy/kth-distinct-string-in-an-array/Java/solution.java) |
 | LeetCode | [1805. Number of Different Integers in a String](https://leetcode.com/problems/number-of-different-integers-in-a-string/) | Easy | Java | 3 ms | [solution.java](./LeetCode/Hash-Table/Easy/number-of-different-integers-in-a-string/Java/solution.java) |
 | LeetCode | [1116. Print Zero Even Odd](https://leetcode.com/problems/print-zero-even-odd/) | Medium | Java | 6 ms | [solution.java](./LeetCode/Concurrency/Medium/print-zero-even-odd/Java/solution.java) |
 | LeetCode | [0898. Bitwise ORs of Subarrays](https://leetcode.com/problems/bitwise-ors-of-subarrays/) | Medium | Java | 136 ms | [solution.java](./LeetCode/Array/Medium/bitwise-ors-of-subarrays/Java/solution.java) |
@@ -734,7 +735,6 @@ Collection of LeetCode questions!
 | LeetCode | [2824. Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | Easy | Java | 3 ms | [solution.java](./LeetCode/Array/Easy/count-pairs-whose-sum-is-less-than-target/Java/solution.java) |
 | LeetCode | [4148. Total Character Score](https://leetcode.com/problems/total-character-score/) | Easy | Java | 2 ms | [solution.java](./LeetCode/General/Easy/total-character-score/Java/solution.java) |
 | LeetCode | [0319. Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | Java | 0 ms | [solution.java](./LeetCode/Math/Medium/bulb-switcher/Java/solution.java) |
-| LeetCode | [2053. Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Java | 7 ms | [solution.java](./LeetCode/Array/Easy/kth-distinct-string-in-an-array/Java/solution.java) |
 | LeetCode | [3530. Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | Java | 431 ms | [solution.java](./LeetCode/Array/Hard/maximum-profit-from-valid-topological-order-in-dag/Java/solution.java) |
 | LeetCode | [3983. Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | Java | 20 ms | [solution.java](./LeetCode/Two-Pointers/Medium/subsequence-after-one-replacement/Java/solution.java) |
 | LeetCode | [3884. First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Java | 1 ms | [solution.java](./LeetCode/Two-Pointers/Easy/first-matching-character-from-both-ends/Java/solution.java) |
