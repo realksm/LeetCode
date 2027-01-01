@@ -563,16 +563,17 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-166-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-64-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-80-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-22-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-167-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-64-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-81-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-22-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
-| LeetCode | 166 |
+| LeetCode | 167 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| LeetCode | [0061. Rotate List](https://leetcode.com/problems/rotate-list/) | Medium | Java | 1 ms | [solution.java](./LeetCode/Linked-List/Medium/rotate-list/Java/solution.java) |
 | LeetCode | [2053. Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Java | 7 ms | [solution.java](./LeetCode/Array/Easy/kth-distinct-string-in-an-array/Java/solution.java) |
 | LeetCode | [1805. Number of Different Integers in a String](https://leetcode.com/problems/number-of-different-integers-in-a-string/) | Easy | Java | 3 ms | [solution.java](./LeetCode/Hash-Table/Easy/number-of-different-integers-in-a-string/Java/solution.java) |
 | LeetCode | [1116. Print Zero Even Odd](https://leetcode.com/problems/print-zero-even-odd/) | Medium | Java | 6 ms | [solution.java](./LeetCode/Concurrency/Medium/print-zero-even-odd/Java/solution.java) |
