@@ -574,7 +574,7 @@ Collection of LeetCode questions!
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
-| TakeUForward | [Majority Element-I](https://takeuforward.org/practice/dsa/majority-element-i) | Unrated | Java | 0.088 | [solution.java](./TakeUForward/General/Unrated/majority-element-i/Java/solution.java) |
+| TakeUForward | [Majority Element-I](https://takeuforward.org/practice/dsa/majority-element-i) | Unrated | Java | 1.044 | [solution.java](./TakeUForward/General/Unrated/majority-element-i/Java/solution.java) |
 | LeetCode | [3494. Find the Minimum Amount of Time to Brew Potions](https://leetcode.com/problems/find-the-minimum-amount-of-time-to-brew-potions/) | Medium | Java | 196 ms | [solution.java](./LeetCode/Array/Medium/find-the-minimum-amount-of-time-to-brew-potions/Java/solution.java) |
 | LeetCode | [3147. Taking Maximum Energy From the Mystic Dungeon](https://leetcode.com/problems/taking-maximum-energy-from-the-mystic-dungeon/) | Medium | Java | 3 ms | [solution.java](./LeetCode/Array/Medium/taking-maximum-energy-from-the-mystic-dungeon/Java/solution.java) |
 | LeetCode | [3186. Maximum Total Damage With Spell Casting](https://leetcode.com/problems/maximum-total-damage-with-spell-casting/) | Medium | Java | 288 ms | [solution.java](./LeetCode/Array/Medium/maximum-total-damage-with-spell-casting/Java/solution.java) |
