@@ -574,7 +574,7 @@ Collection of LeetCode questions!
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
-| TakeUForward | [Maximum Product Subarray in an Array](https://takeuforward.org/practice/dsa/maximum-product-subarray-in-an-array) | Unrated | Java | 0.109 | [solution.java](./TakeUForward/General/Unrated/maximum-product-subarray-in-an-array/Java/solution.java) |
+| TakeUForward | [Maximum Product Subarray in an Array](https://takeuforward.org/practice/dsa/maximum-product-subarray-in-an-array) | Unrated | Java | 0.575 | [solution.java](./TakeUForward/General/Unrated/maximum-product-subarray-in-an-array/Java/solution.java) |
 | TakeUForward | [Majority Element-II](https://takeuforward.org/practice/dsa/majority-element-ii) | Unrated | Java | 0.817 | [solution.java](./TakeUForward/General/Unrated/majority-element-ii/Java/solution.java) |
 | TakeUForward | [Kadane's Algorithm](https://takeuforward.org/practice/dsa/kadane's-algorithm) | Unrated | Java | 0.793 | [solution.java](./TakeUForward/General/Unrated/kadane's-algorithm/Java/solution.java) |
 | TakeUForward | [Majority Element-I](https://takeuforward.org/practice/dsa/majority-element-i) | Unrated | Java | 1.044 | [solution.java](./TakeUForward/General/Unrated/majority-element-i/Java/solution.java) |

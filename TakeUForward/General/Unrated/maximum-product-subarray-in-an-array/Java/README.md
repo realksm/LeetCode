@@ -6,8 +6,8 @@
 
 | Metric | Value | Percentile |
 | --- | --- | --- |
-| Runtime | 0.109 | - |
-| Memory | 62.23 KiB | - |
+| Runtime | 0.575 | - |
+| Memory | 72.29 KiB | - |
 
 ## Problem Statement
 
