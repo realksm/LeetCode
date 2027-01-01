@@ -563,17 +563,18 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-169-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-64-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-81-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-22-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-170-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-64-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-81-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-22-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
 | LeetCode | 167 |
-| TakeUForward | 2 |
+| TakeUForward | 3 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| TakeUForward | [Majority Element-II](https://takeuforward.org/practice/dsa/majority-element-ii) | Unrated | Java | 0.817 | [solution.java](./TakeUForward/General/Unrated/majority-element-ii/Java/solution.java) |
 | TakeUForward | [Kadane's Algorithm](https://takeuforward.org/practice/dsa/kadane's-algorithm) | Unrated | Java | 0.793 | [solution.java](./TakeUForward/General/Unrated/kadane's-algorithm/Java/solution.java) |
 | TakeUForward | [Majority Element-I](https://takeuforward.org/practice/dsa/majority-element-i) | Unrated | Java | 1.044 | [solution.java](./TakeUForward/General/Unrated/majority-element-i/Java/solution.java) |
 | LeetCode | [3494. Find the Minimum Amount of Time to Brew Potions](https://leetcode.com/problems/find-the-minimum-amount-of-time-to-brew-potions/) | Medium | Java | 196 ms | [solution.java](./LeetCode/Array/Medium/find-the-minimum-amount-of-time-to-brew-potions/Java/solution.java) |
