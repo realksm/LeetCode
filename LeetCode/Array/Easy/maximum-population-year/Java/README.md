@@ -8,8 +8,8 @@
 
 | Metric | Value | Percentile |
 | --- | --- | --- |
-| Runtime | 0 ms | Beats 100.00% |
-| Memory | 43.5 MB | Beats 10.82% |
+| Runtime | 0 ms | - |
+| Memory | 43.5 MB | - |
 
 ## Problem Statement
 

@@ -8,15 +8,8 @@
 
 | Metric | Value | Percentile |
 | --- | --- | --- |
-| Runtime | 2 ms | Beats 99.49% |
-| Memory | 43.3 MB | Beats 40.72% |
-
-## Approach & Complexity
-
-- **Time Complexity:** `O(n)`
-- **Space Complexity:** `O(1)`
-
-test
+| Runtime | 2 ms | - |
+| Memory | 43.3 MB | - |
 
 ## Problem Statement
 

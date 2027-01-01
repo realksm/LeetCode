@@ -8,8 +8,8 @@
 
 | Metric | Value | Percentile |
 | --- | --- | --- |
-| Runtime | 2 ms | Beats 99.38% |
-| Memory | 47.2 MB | Beats 5.31% |
+| Runtime | 2 ms | - |
+| Memory | 47.1 MB | - |
 
 ## Problem Statement
 
@@ -62,4 +62,4 @@ The sum of `nums[0]` and `nums[1]` is `3 + 3 = 6`, which equals the target. Ther
 **Follow-up: **Can you come up with an algorithm that is less than `O(n^2)` time complexity?
 
 ---
-*Synced automatically with CodeSync on 2026-04-25.*
+*Synced automatically with CodeSync on 2026-12-31.*

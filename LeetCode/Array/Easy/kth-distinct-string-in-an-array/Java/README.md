@@ -4,6 +4,13 @@
 
 **Topics:** `Array` · `Hash Table` · `String` · `Counting`
 
+## Submission Stats
+
+| Metric | Value | Percentile |
+| --- | --- | --- |
+| Runtime | 7 ms | - |
+| Memory | 45.8 MB | - |
+
 ## Problem Statement
 
 A **distinct string** is a string that is present only **once** in an array.
@@ -51,4 +58,4 @@ The only distinct string is "b". Since there are fewer than 3 distinct strings, 
 	- `arr[i]` consists of lowercase English letters.
 
 ---
-*Synced automatically with CodeSync on 2026-12-31.*
+*Synced automatically with CodeSync on 2026-12-30.*
