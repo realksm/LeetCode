@@ -11,6 +11,10 @@
 | Runtime | 1 ms | Beats 21.08% |
 | Memory | 43.6 MB | Beats 85.66% |
 
+## Approach & Complexity
+
+I used xyz approch
+
 ## Problem Statement
 
 Given the `head` of a linked list, rotate the list to the right by `k` places.
