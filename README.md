@@ -563,17 +563,18 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-174-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-64-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-81-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-22-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-175-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-64-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-81-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-22-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
 | LeetCode | 167 |
-| TakeUForward | 7 |
+| TakeUForward | 8 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| TakeUForward | [4 Sum](https://takeuforward.org/practice/dsa/4-sum) | Unrated | Java | 1.844 | [solution.java](./TakeUForward/General/Unrated/4-sum/Java/solution.java) |
 | TakeUForward | [Next Permutation](https://takeuforward.org/practice/dsa/next-permutation) | Unrated | Java | 0.804 | [solution.java](./TakeUForward/General/Unrated/next-permutation/Java/solution.java) |
 | TakeUForward | [3 Sum](https://takeuforward.org/practice/dsa/3-sum) | Unrated | Java | 0.13 | [solution.java](./TakeUForward/General/Unrated/3-sum/Java/solution.java) |
 | TakeUForward | [Sort an array of 0's 1's and 2's](https://takeuforward.org/practice/dsa/sort-an-array-of-0's-1's-and-2's) | Unrated | Java | 0.950 | [solution.java](./TakeUForward/General/Unrated/sort-an-array-of-0's-1's-and-2's/Java/solution.java) |
