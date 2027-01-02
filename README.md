@@ -563,17 +563,18 @@ Collection of LeetCode questions!
 <!-- CODESYNC:START -->
 ## Synced Solutions Dashboard
 
-![Total Solved](https://img.shields.io/badge/Solved-172-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-64-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-81-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-22-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-173-111111?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-64-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-81-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-22-ef4444?style=flat-square)
 
 | Platform | Solved |
 | --- | ---: |
 | LeetCode | 167 |
-| TakeUForward | 5 |
+| TakeUForward | 6 |
 
 ### Problems
 
 | Platform | Problem | Difficulty | Language | Runtime | Solution |
 | --- | --- | --- | --- | --- | --- |
+| TakeUForward | [3 Sum](https://takeuforward.org/practice/dsa/3-sum) | Unrated | Java | 0.13 | [solution.java](./TakeUForward/General/Unrated/3-sum/Java/solution.java) |
 | TakeUForward | [Sort an array of 0's 1's and 2's](https://takeuforward.org/practice/dsa/sort-an-array-of-0's-1's-and-2's) | Unrated | Java | 0.950 | [solution.java](./TakeUForward/General/Unrated/sort-an-array-of-0's-1's-and-2's/Java/solution.java) |
 | TakeUForward | [Maximum Product Subarray in an Array](https://takeuforward.org/practice/dsa/maximum-product-subarray-in-an-array) | Unrated | Java | 0.575 | [solution.java](./TakeUForward/General/Unrated/maximum-product-subarray-in-an-array/Java/solution.java) |
 | TakeUForward | [Majority Element-II](https://takeuforward.org/practice/dsa/majority-element-ii) | Unrated | Java | 0.817 | [solution.java](./TakeUForward/General/Unrated/majority-element-ii/Java/solution.java) |
